@@ -1,0 +1,6 @@
+data/
+modelos/
+.venv/
+__pycache__/
+reports/log_*.txt
+reports/vistazo.png

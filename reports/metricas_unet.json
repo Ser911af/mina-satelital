@@ -1,0 +1,13 @@
+{
+  "objetivo": "área intervenida (construido + suelo desnudo, Impact Observatory)",
+  "prueba": "2023, franja este (25 %) nunca vista",
+  "linea_base": {
+    "metodo": "umbral NDVI < 0.10",
+    "IoU": 0.344
+  },
+  "unet": {
+    "IoU": 0.605,
+    "IoU_validacion_2022": 0.538
+  },
+  "unet_mismo_anio_zona_oeste": 0.493
+}
