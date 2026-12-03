@@ -36,7 +36,7 @@ IoU: intersección sobre unión entre lo que marca el modelo y la etiqueta (1 = 
 ```bash
 python -m venv .venv
 .venv/Scripts/python -m pip install -r requirements.txt        # en Mac: .venv/bin/python
-.venv/Scripts/python src/descargar.py      # ~300 MB, sin cuenta
+.venv/Scripts/python src/descargar.py      # ~170 MB, sin cuenta
 .venv/Scripts/python src/entrenar_unet.py  # ~40 min en CPU; en Mac con chip Apple se puede usar device="mps"
 .venv/Scripts/python src/aplicar.py
 ```
